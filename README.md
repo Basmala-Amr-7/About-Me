@@ -32,5 +32,5 @@ This project was created as a practice project to review and apply basic HTML an
 
 - GitHub: [Basmala-Amr-7](https://github.com/Basmala-Amr-7)
 - Project Repository: [About Me](https://github.com/Basmala-Amr-7/About-Me)
-- Live Demo: [Open Project](https://about-me-zeta-two-47.vercel.app/)
+- Live Demo: [Open Project](https://bamala-amr-elsayed.vercel.app)
 - LinkedIn: [Basmala Amr](https://www.linkedin.com/in/basmala-amr-76aa8a37a/)
